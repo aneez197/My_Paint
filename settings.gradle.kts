@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "My Paint"
+rootProject.name = "SketchStudio"
 include(":app")
  
