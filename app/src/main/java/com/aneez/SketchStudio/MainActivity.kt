@@ -1,4 +1,4 @@
-package com.aneez.mypaint
+package com.aneez.SketchStudio
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

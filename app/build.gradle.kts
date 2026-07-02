@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.aneez.mypaint"
+    namespace = "com.aneez.SketchStudio"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.aneez.mypaint"
+        applicationId = "com.aneez.SketchStudio"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
